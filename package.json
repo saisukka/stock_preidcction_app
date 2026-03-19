@@ -1,6 +1,7 @@
 {
-  "name": "Scrim-s06866h",
+  "name": "stock-prediction-app",
   "description": "https://scrimba.com/the-ai-engineer-path-c02v/~015",
+  "type": "module",
   "scripts": {
     "start": "vite",
     "dev": "vite",
